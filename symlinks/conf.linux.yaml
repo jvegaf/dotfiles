@@ -15,6 +15,7 @@
     ~/.config/btop: os/linux/btop
     ~/.config/dunst : os/linux/dunst
     ~/.config/fastfetch: os/linux/fastfetch
+    ~/.config/fontconfig: os/linux/fontconfig
     ~/.config/foot: os/linux/foot
     ~/.config/ghostty: os/linux/ghostty
     ~/.config/helix: os/linux/helix
@@ -25,7 +26,9 @@
     ~/.config/kitty: os/linux/kitty
     ~/.config/lazydocker: os/linux/lazydocker
     ~/.config/lazygit: os/linux/lazygit
+    ~/.config/ly: os/linux/ly
     ~/.config/mako: os/linux/mako
+    ~/.config/mango: os/linux/mango
     ~/.config/mcp/mcp.json: os/linux/mcp/mcp.json
     ~/.config/mise: os/linux/mise
     ~/.config/niri: os/linux/niri

@@ -6,3 +6,4 @@ export PATH="$PATH:/home/th3g3ntl3man/.lmstudio/bin"
 
 
 . "$HOME/.local/share/../bin/env"
+. "$HOME/.cargo/env"

@@ -23,3 +23,11 @@
 *pycache*
 /os/linux/herdr/session-history.json
 /os/linux/mango/dms
+/os/linux/alacritty/dank-theme.toml
+/os/linux/ghostty/themes/dankcolors
+/os/linux/herdr/config.toml.herdr-gentle-agents.bak
+/os/linux/herdr/release-notes.json
+/os/linux/kitty/dank-tabs.conf
+/os/linux/kitty/dank-theme.conf
+/os/linux/zed/themes/dank-zed-theme.json
+/os/linux/dms/firefox.css

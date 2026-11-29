@@ -1,9 +1,12 @@
 {
   "agent_servers": {
-    "pi-acp": {
+    "opencode-v2": {
       "type": "registry"
     },
     "opencode": {
+      "type": "registry"
+    },
+    "pi-acp": {
       "type": "registry"
     }
   },
@@ -27,7 +30,7 @@
     "provider": "copilot",
   },
   "telemetry": {
-    "diagnostics": true,
+    "diagnostics": false,
     "metrics": false,
   },
   "base_keymap": "VSCode",

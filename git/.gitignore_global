@@ -21,3 +21,4 @@ libsigar-universal64-macosx.dylib
 *.no-commit.*
 
 .sdkmanrc
+.atl
