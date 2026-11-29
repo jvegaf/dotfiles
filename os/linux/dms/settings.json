@@ -4,7 +4,7 @@
     "mango"
   ],
   "configVersion": 42,
-  "density": "dense",
+  "density": "compact",
   "currentThemeName": "dynamic",
   "currentThemeCategory": "dynamic",
   "barConfigs": [
@@ -94,7 +94,7 @@
       "widgetStyle": "pills",
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "widgetPadding": 5,
+      "widgetPadding": 7,
       "batteryColorMode": "theme",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
@@ -187,7 +187,8 @@
       "islandFloating": false,
       "islandPlacement": "free",
       "islandReserveThickness": 40,
-      "islandCompactThickness": 32
+      "islandCompactThickness": 34,
+      "islandSatelliteGap": 8
     },
     {
       "id": "dot1794250369271",
@@ -218,7 +219,7 @@
         "controlCenterButton"
       ],
       "spacing": 4,
-      "innerPadding": -4,
+      "innerPadding": -2,
       "barInsetPadding": -1,
       "barLengthPadding": 0,
       "barLengthMode": "full",
@@ -236,7 +237,7 @@
       "widgetStyle": "pills",
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "widgetPadding": 5,
+      "widgetPadding": 7,
       "batteryColorMode": "theme",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
@@ -279,7 +280,9 @@
       "hoverPopoutDelay": 150,
       "island": false,
       "dot": true,
-      "islandNotch": true
+      "islandNotch": true,
+      "islandCompactThickness": 34,
+      "islandSatelliteGap": 8
     }
   ],
   "firstDayOfWeek": 1,
@@ -299,5 +302,47 @@
   },
   "spotlightSectionViewModes": {
     "plugin_webSearch": "list"
-  }
+  },
+  "hyprlandLayoutBorderSize": 5,
+  "hyprlandWobbleEnabled": false,
+  "interfaceStyle": "expressive",
+  "foregroundLayerTransparency": 1,
+  "popupTransparency": 1,
+  "matugenScheme": "scheme-tonal-spot",
+  "matugenSourceMode": "dominant",
+  "matugenContrast": 0,
+  "matugenSpec": "dms",
+  "connectedFrameBarStyleBackups": {},
+  "frameEnabled": false,
+  "muxType": "herdr",
+  "dashTabs": [
+    {
+      "id": "overview",
+      "enabled": true
+    },
+    {
+      "id": "media",
+      "enabled": true
+    },
+    {
+      "id": "wallpaper",
+      "enabled": true
+    },
+    {
+      "id": "weather",
+      "enabled": true
+    },
+    {
+      "id": "wellbeing",
+      "enabled": true
+    },
+    {
+      "id": "notifications",
+      "enabled": false
+    },
+    {
+      "id": "settings",
+      "enabled": false
+    }
+  ]
 }

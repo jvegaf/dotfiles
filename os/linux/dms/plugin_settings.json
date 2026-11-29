@@ -2,15 +2,16 @@
   "aiOverviewControl": {
     "enabled": true,
     "refreshInterval": "120000",
-    "providerSelection": "pi",
+    "providerSelection": "pi,opencode",
     "pillProviders": "pi",
-    "pinnedProviders": "pi"
+    "pinnedProviders": "pi,opencode"
   },
   "quickCapture": {
     "enabled": true
   },
   "wallpaperCarousel": {
-    "enabled": true
+    "enabled": true,
+    "wallpaperDirectory": "/home/th3g3ntl3man/.backgrounds"
   },
   "aiQuotas": {
     "enabled": true,
@@ -21,12 +22,13 @@
     "deepSeekEnabled": false,
     "grokEnabled": false,
     "antigravityEnabled": false,
-    "openCodeApiKey": "",
-    "openRouterEnabled": true,
+    "openCodeApiKey": "$OPENCODE_GO_API_KEY",
+    "openRouterEnabled": false,
     "showResetCountdown": true,
     "refreshInterval": 120,
     "displayMode": "used",
-    "pinnedLimits": "{\"claude\":[\"5h\"],\"codex\":[\"5h\"],\"opencode\":[\"Rolling\",\"Weekly\",\"Monthly\"],\"zai\":[\"5h\"],\"kimi\":[\"5h\"],\"deepseek\":[\"balance\"],\"openrouter\":[\"balance\"],\"grok\":[\"Billing\"],\"antigravity\":[\"Gemini Models - Five Hour Limit Remaining\"]}"
+    "pinnedLimits": "{\"claude\":[\"5h\"],\"codex\":[\"5h\"],\"opencode\":[\"Rolling\",\"Weekly\",\"Monthly\"],\"zai\":[\"5h\"],\"kimi\":[\"5h\"],\"deepseek\":[\"balance\"],\"openrouter\":[\"balance\"],\"grok\":[\"Billing\"],\"antigravity\":[\"Gemini Models - Five Hour Limit Remaining\"]}",
+    "copilotEnabled": false
   },
   "systemMonitorPlus": {
     "enabled": true,
@@ -2294,7 +2296,7 @@
       {
         "t": "alp",
         "s": "Arch Linux Packages",
-        "u": "https://www.archlinux.org/packages/?sort=&q=%s"
+        "u": "https://archlinux.org/packages/?sort=&q=%s"
       },
       {
         "t": "alpha",
@@ -2309,7 +2311,7 @@
       {
         "t": "alt",
         "s": "alternativeTo",
-        "u": "http://alternativeto.net/SearchResult.aspx?search=%s"
+        "u": "https://alternativeto.net/browse/search/?q=%s"
       },
       {
         "t": "altbe",
@@ -3339,7 +3341,7 @@
       {
         "t": "apkg",
         "s": "Arch Package Search",
-        "u": "https://www.archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
+        "u": "https://archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
       },
       {
         "t": "apkm",
@@ -3844,7 +3846,7 @@
       {
         "t": "archpkg",
         "s": "Arch Linux Packages",
-        "u": "https://www.archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
+        "u": "https://archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
       },
       {
         "t": "archpl",
@@ -4514,7 +4516,7 @@
       {
         "t": "au",
         "s": "Arch Linux User Repository",
-        "u": "https://aur.archlinux.org/packages/?K=%s"
+        "u": "https://aur.archlinux.org/packages?K=%s"
       },
       {
         "t": "aub",
@@ -4649,7 +4651,7 @@
       {
         "t": "aur",
         "s": "Arch User Repository",
-        "u": "https://aur.archlinux.org/packages/?K=%s"
+        "u": "https://aur.archlinux.org/packages?K=%s"
       },
       {
         "t": "aurp",
@@ -5239,7 +5241,7 @@
       {
         "t": "bangs",
         "s": "Search all !bangs",
-        "u": "https://duckduckgo.com/bang?q=%s"
+        "u": "https://duckduckgo.com/bangs?q=%s"
       },
       {
         "t": "banned",
@@ -12719,7 +12721,7 @@
       {
         "t": "dax",
         "s": "DuckDuckGo",
-        "u": "http://duckduckgo.com/?q=%s"
+        "u": "https://duckduckgo.com/?q=%s"
       },
       {
         "t": "day",
@@ -12899,7 +12901,7 @@
       {
         "t": "dcc",
         "s": "dict.cc",
-        "u": "http://www.dict.cc/?s=%s"
+        "u": "https://www.dict.cc/?s=%s"
       },
       {
         "t": "dccomics",
@@ -13039,7 +13041,7 @@
       {
         "t": "ddg",
         "s": "DuckDuckGo",
-        "u": "http://duckduckgo.com/?q=%s"
+        "u": "https://duckduckgo.com/?q=%s"
       },
       {
         "t": "ddgee",
@@ -13459,7 +13461,7 @@
       {
         "t": "deen",
         "s": "dict.cc free dictionary (de<>en)",
-        "u": "http://www.dict.cc/?s=%s"
+        "u": "https://www.dict.cc/?s=%s"
       },
       {
         "t": "deeo",
@@ -13554,7 +13556,7 @@
       {
         "t": "define",
         "s": "The Free Dictionary",
-        "u": "http://www.thefreedictionary.com/%s"
+        "u": "https://www.thefreedictionary.com/%s"
       },
       {
         "t": "defkey",
@@ -13569,7 +13571,7 @@
       {
         "t": "def",
         "s": "The Free Dictionary",
-        "u": "http://www.thefreedictionary.com/%s"
+        "u": "https://www.thefreedictionary.com/%s"
       },
       {
         "t": "de",
@@ -14114,7 +14116,7 @@
       {
         "t": "dic",
         "s": "http://www.merriam-webster.com/",
-        "u": "http://www.merriam-webster.com/dictionary/%s"
+        "u": "https://www.merriam-webster.com/dictionary/%s"
       },
       {
         "t": "dicinfo",
@@ -14179,7 +14181,7 @@
       {
         "t": "dict.cc",
         "s": "dict.cc",
-        "u": "http://www.dict.cc/?s=%s"
+        "u": "https://www.dict.cc/?s=%s"
       },
       {
         "t": "dict",
@@ -14199,7 +14201,7 @@
       {
         "t": "dictionary",
         "s": "The Free Dictionary",
-        "u": "http://www.thefreedictionary.com/%s"
+        "u": "https://www.thefreedictionary.com/%s"
       },
       {
         "t": "dictleode",
@@ -14459,7 +14461,7 @@
       {
         "t": "discord",
         "s": "Discord Invite",
-        "u": "https://discordapp.com/invite/%s"
+        "u": "https://discord.com/invite/%s"
       },
       {
         "t": "discountoffice",
@@ -14649,7 +14651,7 @@
       {
         "t": "dk",
         "s": "docker hub",
-        "u": "https://store.docker.com/search?q=%s"
+        "u": "https://hub.docker.com/search?q=%s"
       },
       {
         "t": "dkes",
@@ -14679,7 +14681,7 @@
       {
         "t": "dkstore",
         "s": "Docker Store",
-        "u": "https://store.docker.com/search?q=%s"
+        "u": "https://hub.docker.com/search?q=%s"
       },
       {
         "t": "dkwk",
@@ -14974,7 +14976,7 @@
       {
         "t": "docker",
         "s": "Docker Store",
-        "u": "https://store.docker.com/search?q=%s"
+        "u": "https://hub.docker.com/search?q=%s"
       },
       {
         "t": "dockerhub",
@@ -15884,7 +15886,7 @@
       {
         "t": "d",
         "s": "The Free Dictionary",
-        "u": "http://www.thefreedictionary.com/%s"
+        "u": "https://www.thefreedictionary.com/%s"
       },
       {
         "t": "dthority",
@@ -15959,7 +15961,7 @@
       {
         "t": "?",
         "s": "DuckDuckGo",
-        "u": "http://duckduckgo.com/?q=%s"
+        "u": "https://duckduckgo.com/?q=%s"
       },
       {
         "t": "duckgoes",
@@ -15974,7 +15976,7 @@
       {
         "t": "duden",
         "s": "Duden",
-        "u": "http://www.duden.de/suchen/dudenonline/%s"
+        "u": "https://www.duden.de/suchen/dudenonline/%s"
       },
       {
         "t": "duedil",
@@ -16444,7 +16446,7 @@
       {
         "t": "ebayuk",
         "s": "ebay.co.uk",
-        "u": "https://www.ebay.co.uk/sch/items/?_nkw=%s"
+        "u": "https://www.ebay.co.uk/sch/i.html?_nkw=%s"
       },
       {
         "t": "ebbe",
@@ -16629,7 +16631,7 @@
       {
         "t": "ebuk",
         "s": "ebay.co.uk",
-        "u": "https://www.ebay.co.uk/sch/items/?_nkw=%s"
+        "u": "https://www.ebay.co.uk/sch/i.html?_nkw=%s"
       },
       {
         "t": "ebuyer",
@@ -18594,7 +18596,7 @@
       {
         "t": "euk",
         "s": "ebay.co.uk",
-        "u": "https://www.ebay.co.uk/sch/items/?_nkw=%s"
+        "u": "https://www.ebay.co.uk/sch/i.html?_nkw=%s"
       },
       {
         "t": "e.uk",
@@ -19819,7 +19821,7 @@
       {
         "t": "f",
         "s": "Flickr",
-        "u": "http://www.flickr.com/search/?q=%s"
+        "u": "https://www.flickr.com/search/?q=%s"
       },
       {
         "t": "ffm",
@@ -21804,7 +21806,7 @@
       {
         "t": "ga",
         "s": "Google Australia",
-        "u": "http://www.google.com.au/search?q=%s"
+        "u": "https://www.google.com.au/search?q=%s"
       },
       {
         "t": "gah",
@@ -22074,7 +22076,7 @@
       {
         "t": "gau",
         "s": "Google AU",
-        "u": "http://www.google.com.au/search?&source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+        "u": "https://www.google.com.au/search?&source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
       },
       {
         "t": "gawi",
@@ -22114,7 +22116,7 @@
       {
         "t": "gbe",
         "s": "Google BE",
-        "u": "http://www.google.be/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+        "u": "https://www.google.be/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
       },
       {
         "t": "gbeo",
@@ -22194,7 +22196,7 @@
       {
         "t": "gbr",
         "s": "Google BR",
-        "u": "http://www.google.com.br/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+        "u": "https://www.google.com.br/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
       },
       {
         "t": "gbs",
@@ -22214,7 +22216,7 @@
       {
         "t": "gca",
         "s": "Google CA",
-        "u": "http://www.google.ca/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+        "u": "https://www.google.ca/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
       },
       {
         "t": "gcal",
@@ -22269,7 +22271,7 @@
       {
         "t": "gcl",
         "s": "Google CL",
-        "u": "http://www.google.cl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+        "u": "https://www.google.cl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
       },
       {
         "t": "gcmap",
@@ -23064,7 +23066,7 @@
       {
         "t": "ghk",
         "s": "Google HK",
-        "u": "http://www.google.com.hk/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+        "u": "https://www.google.com.hk/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
       },
       {
         "t": "ghl",
@@ -23279,17 +23281,17 @@
       {
         "t": "gimages",
         "s": "Google Images",
-        "u": "http://google.com/search?tbm=isch&q=%s&tbs=imgo:1"
+        "u": "https://www.google.com/search?q=%s&tbs=imgo:1&udm=2"
       },
       {
         "t": "gimg",
         "s": "Google Images",
-        "u": "https://www.google.com/search?tbm=isch&q=%s&tbs=imgo:1"
+        "u": "https://www.google.com/search?q=%s&tbs=imgo:1&udm=2"
       },
       {
         "t": "gim",
         "s": "Google Images",
-        "u": "https://google.com/search?tbm=isch&q=%s&tbs=imgo:1"
+        "u": "https://www.google.com/search?q=%s&tbs=imgo:1&udm=2"
       },
       {
         "t": "gin",
@@ -23324,7 +23326,7 @@
       {
         "t": "gis",
         "s": "Google Image Search",
-        "u": "https://www.google.com/search?site=imghp&tbm=isch&q=%s"
+        "u": "https://www.google.com/search?site=imghp&q=%s&udm=2"
       },
       {
         "t": "gisoff",
@@ -23364,7 +23366,7 @@
       {
         "t": "github",
         "s": "GitHub.com",
-        "u": "http://github.com/search?q=%s&type=Everything&repo=&langOverride=&start_value=1"
+        "u": "https://github.com/search?q=%s&type=Everything&repo=&langOverride=&start_value=1"
       },
       {
         "t": "githubhelp",
@@ -23449,7 +23451,7 @@
       {
         "t": "gj",
         "s": "Google Japan",
-        "u": "http://www.google.co.jp/search?q=%s"
+        "u": "https://www.google.co.jp/search?q=%s"
       },
       {
         "t": "gjp",
@@ -23654,7 +23656,7 @@
       {
         "t": "gmap",
         "s": "Google Maps",
-        "u": "http://maps.google.com/maps?q=%s"
+        "u": "https://www.google.com/maps?q=%s"
       },
       {
         "t": "gmaps",
@@ -23884,7 +23886,7 @@
       {
         "t": "gnl",
         "s": "Google NL",
-        "u": "http://www.google.nl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+        "u": "https://www.google.nl/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
       },
       {
         "t": "gnlm",
@@ -24174,7 +24176,7 @@
       {
         "t": "goodreads",
         "s": "GoodReads",
-        "u": "http://www.goodreads.com/search/search?search_type=books&search[query]=%s"
+        "u": "https://www.goodreads.com/search?q=%s"
       },
       {
         "t": "goodreadslist",
@@ -24219,12 +24221,12 @@
       {
         "t": "googleimages",
         "s": "Google Images",
-        "u": "http://google.com/search?tbm=isch&q=%s&tbs=imgo:1"
+        "u": "https://www.google.com/search?q=%s&tbs=imgo:1&udm=2"
       },
       {
         "t": "googleimg",
         "s": "Google Image",
-        "u": "https://google.com/search?tbm=isch&q=%s&tbs=imgo:1"
+        "u": "https://www.google.com/search?q=%s&tbs=imgo:1&udm=2"
       },
       {
         "t": "googlein",
@@ -24249,12 +24251,12 @@
       {
         "t": "googlemap",
         "s": "Google Maps",
-        "u": "http://maps.google.com/maps?q=%s"
+        "u": "https://www.google.com/maps?q=%s"
       },
       {
         "t": "googlemaps",
         "s": "Google Maps",
-        "u": "http://maps.google.com/maps?q=%s"
+        "u": "https://www.google.com/maps?q=%s"
       },
       {
         "t": "googleoz",
@@ -24794,7 +24796,7 @@
       {
         "t": "greddit",
         "s": "Reddit Google search",
-        "u": "https://google.com/search?q=site%3Areddit.com+%s"
+        "u": "https://www.google.com/search?q=site%3Areddit.com+%s"
       },
       {
         "t": "greek",
@@ -26584,7 +26586,7 @@
       {
         "t": "gtw",
         "s": "Google TW",
-        "u": "http://www.google.com.tw/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
+        "u": "https://www.google.com.tw/search?source=hp&q=%s&meta=&aq=f&aqi=g10&aql=&oq=&gs_rfai="
       },
       {
         "t": "gtwiki",
@@ -26864,7 +26866,7 @@
       {
         "t": "gv",
         "s": "Google Video",
-        "u": "https://www.google.com/search?tbm=vid&q=%s"
+        "u": "https://www.google.com/search?q=%s&udm=7"
       },
       {
         "t": "gviewer",
@@ -27899,7 +27901,7 @@
       {
         "t": "history",
         "s": "History",
-        "u": "http://www.history.com/search?search-field=%s&x=0&y=0"
+        "u": "https://www.history.com/search?search-field=%s&x=0&y=0"
       },
       {
         "t": "hitchwiki",
@@ -27979,7 +27981,7 @@
       {
         "t": "hlb",
         "s": "How Long to Beat",
-        "u": "http://howlongtobeat.com/?q=%s"
+        "u": "https://howlongtobeat.com/?q=%s"
       },
       {
         "t": "hlectura",
@@ -28009,7 +28011,7 @@
       {
         "t": "hltb",
         "s": "How Long To Beat",
-        "u": "http://howlongtobeat.com/?q=%s"
+        "u": "https://howlongtobeat.com/?q=%s"
       },
       {
         "t": "hltv",
@@ -31339,7 +31341,7 @@
       {
         "t": "jisho",
         "s": "Jisho",
-        "u": "http://jisho.org/search/%s"
+        "u": "https://jisho.org/search/%s"
       },
       {
         "t": "jit",
@@ -32754,7 +32756,7 @@
       {
         "t": "knowyourmeme",
         "s": "Know Your Meme",
-        "u": "http://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
+        "u": "https://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
       },
       {
         "t": "koboca",
@@ -33284,7 +33286,7 @@
       {
         "t": "kym",
         "s": "Know Your Meme",
-        "u": "http://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
+        "u": "https://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
       },
       {
         "t": "kyobo",
@@ -36924,7 +36926,7 @@
       {
         "t": "mc",
         "s": "Metacritic",
-        "u": "http://www.metacritic.com/search/all/%s/results"
+        "u": "https://www.metacritic.com/search/all/%s/results"
       },
       {
         "t": "mcm",
@@ -37414,7 +37416,7 @@
       {
         "t": "meme",
         "s": "Know Your Meme",
-        "u": "http://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
+        "u": "https://knowyourmeme.com/search?utf8=%E2%9C%93&q=%s"
       },
       {
         "t": "memento",
@@ -37549,7 +37551,7 @@
       {
         "t": "merriamwebster",
         "s": "Merriam-Webster",
-        "u": "http://www.merriam-webster.com/dictionary/%s"
+        "u": "https://www.merriam-webster.com/dictionary/%s"
       },
       {
         "t": "mesh",
@@ -37599,7 +37601,7 @@
       {
         "t": "metacritic",
         "s": "Metacritic",
-        "u": "http://www.metacritic.com/search/all/%s/results"
+        "u": "https://www.metacritic.com/search/all/%s/results"
       },
       {
         "t": "metaculus",
@@ -39759,7 +39761,7 @@
       {
         "t": "mwd",
         "s": "Merriam-Webster Dictionary",
-        "u": "http://www.merriam-webster.com/dictionary/%s"
+        "u": "https://www.merriam-webster.com/dictionary/%s"
       },
       {
         "t": "mweb",
@@ -39784,7 +39786,7 @@
       {
         "t": "mw",
         "s": "Merriam-Webster Dictionary",
-        "u": "http://www.merriam-webster.com/dictionary/%s"
+        "u": "https://www.merriam-webster.com/dictionary/%s"
       },
       {
         "t": "mwm",
@@ -40289,7 +40291,7 @@
       {
         "t": "naver",
         "s": "Naver",
-        "u": "http://search.naver.com/search.naver?where=nexearch&sm=osd&ie={inputEncoding}&query=%s"
+        "u": "https://search.naver.com/search.naver?where=nexearch&sm=osd&ie={inputEncoding}&query=%s"
       },
       {
         "t": "navm",
@@ -41074,12 +41076,12 @@
       {
         "t": "nico",
         "s": "Nico Nico Douga",
-        "u": "http://www.nicovideo.jp/search/%s"
+        "u": "https://www.nicovideo.jp/search/%s"
       },
       {
         "t": "niconico",
         "s": "Niconico",
-        "u": "http://www.nicovideo.jp/search/%s"
+        "u": "https://www.nicovideo.jp/search/%s"
       },
       {
         "t": "niebezpiecznik",
@@ -44079,7 +44081,7 @@
       {
         "t": "pac",
         "s": "Arch Linux Package Database",
-        "u": "https://www.archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
+        "u": "https://archlinux.org/packages/?sort=&q=%s&maintainer=&flagged="
       },
       {
         "t": "pacific",
@@ -44124,7 +44126,7 @@
       {
         "t": "pacman",
         "s": "Arch Package Repo",
-        "u": "https://www.archlinux.org/packages/?sort=&q=%s"
+        "u": "https://archlinux.org/packages/?sort=&q=%s"
       },
       {
         "t": "paco",
@@ -45464,7 +45466,7 @@
       {
         "t": "pin",
         "s": "Pinterest",
-        "u": "http://pinterest.com/search/pins/?q=%s"
+        "u": "https://www.pinterest.com/search/pins/?q=%s"
       },
       {
         "t": "pinside",
@@ -45569,7 +45571,7 @@
       {
         "t": "pixiv",
         "s": "Pixiv",
-        "u": "http://www.pixiv.net/search.php?word=%s"
+        "u": "https://www.pixiv.net/tags/%s/artworks"
       },
       {
         "t": "pix",
@@ -45599,7 +45601,7 @@
       {
         "t": "pkg",
         "s": "Arch Linux Packages",
-        "u": "https://www.archlinux.org/packages/?sort=&q=%s"
+        "u": "https://archlinux.org/packages/?sort=&q=%s"
       },
       {
         "t": "pkgrd",
@@ -50379,7 +50381,7 @@
       {
         "t": "rt",
         "s": "Rotten Tomatoes",
-        "u": "https://www.rottentomatoes.com/search/?search=%s"
+        "u": "https://www.rottentomatoes.com/search?search=%s"
       },
       {
         "t": "rts",
@@ -55049,7 +55051,7 @@
       {
         "t": "steam",
         "s": "Steam",
-        "u": "http://store.steampowered.com/search/?term=%s"
+        "u": "https://store.steampowered.com/search/?term=%s"
       },
       {
         "t": "steamtrades",
@@ -55104,7 +55106,7 @@
       {
         "t": "ste",
         "s": "Steam",
-        "u": "http://store.steampowered.com/search/?term=%s"
+        "u": "https://store.steampowered.com/search/?term=%s"
       },
       {
         "t": "stex",
@@ -56974,7 +56976,7 @@
       {
         "t": "tenor",
         "s": "tenor",
-        "u": "https://tenor.com/search/%s"
+        "u": "https://tenor.com/search/%s-gifs"
       },
       {
         "t": "tensorflow",
@@ -57199,7 +57201,7 @@
       {
         "t": "tfd",
         "s": "The Free Dictionary",
-        "u": "http://www.thefreedictionary.com/%s"
+        "u": "https://www.thefreedictionary.com/%s"
       },
       {
         "t": "tfes",
@@ -57394,7 +57396,7 @@
       {
         "t": "thefreedictionary",
         "s": "The Free Dictionary",
-        "u": "http://www.thefreedictionary.com/%s"
+        "u": "https://www.thefreedictionary.com/%s"
       },
       {
         "t": "thefunny",
@@ -57529,7 +57531,7 @@
       {
         "t": "thes",
         "s": "Thesaurus",
-        "u": "http://www.thesaurus.com/browse/%s"
+        "u": "https://www.thesaurus.com/browse/%s"
       },
       {
         "t": "thetoptens",
@@ -58799,7 +58801,7 @@
       {
         "t": "tref",
         "s": "Thesaurus at Reference.com",
-        "u": "http://www.thesaurus.com/browse/%s"
+        "u": "https://www.thesaurus.com/browse/%s"
       },
       {
         "t": "trello",
@@ -59104,7 +59106,7 @@
       {
         "t": "t",
         "s": "Thesaurus.com",
-        "u": "http://www.thesaurus.com/browse/%s"
+        "u": "https://www.thesaurus.com/browse/%s"
       },
       {
         "t": "tti",
@@ -59544,7 +59546,7 @@
       {
         "t": "twitchc",
         "s": "Twitch Channel",
-        "u": "https://twitch.tv/%s"
+        "u": "https://www.twitch.tv/%s"
       },
       {
         "t": "twitche",
@@ -59564,7 +59566,7 @@
       {
         "t": "twitch",
         "s": "Twitch.tv",
-        "u": "https://twitch.tv/%s"
+        "u": "https://www.twitch.tv/%s"
       },
       {
         "t": "twitters",
@@ -60699,7 +60701,7 @@
       {
         "t": "urbandictionary",
         "s": "Urban Dictionary",
-        "u": "http://www.urbandictionary.com/define.php?term=%s"
+        "u": "https://www.urbandictionary.com/define.php?term=%s"
       },
       {
         "t": "urbanfx",
@@ -60709,7 +60711,7 @@
       {
         "t": "urban",
         "s": "Urban Dictionary",
-        "u": "http://www.urbandictionary.com/define.php?term=%s"
+        "u": "https://www.urbandictionary.com/define.php?term=%s"
       },
       {
         "t": "urbout",
@@ -60979,7 +60981,7 @@
       {
         "t": "u",
         "s": "Urban Dictionary",
-        "u": "http://www.urbandictionary.com/define.php?term=%s"
+        "u": "https://www.urbandictionary.com/define.php?term=%s"
       },
       {
         "t": "uu",
@@ -63249,7 +63251,7 @@
       {
         "t": "wes",
         "s": "Wikipedia (ES)",
-        "u": "http://es.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
+        "u": "https://es.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
       },
       {
         "t": "w-es",
@@ -63289,7 +63291,7 @@
       {
         "t": "we",
         "s": "Wikipedia",
-        "u": "http://en.wikipedia.org/wiki/%s"
+        "u": "https://en.wikipedia.org/wiki/%s"
       },
       {
         "t": "wfa",
@@ -63809,7 +63811,7 @@
       {
         "t": "wikide",
         "s": "Wikipedia",
-        "u": "http://de.wikipedia.org/w/index.php?search=%s "
+        "u": "https://de.wikipedia.org/w/index.php?search=%s"
       },
       {
         "t": "wikidex",
@@ -63919,7 +63921,7 @@
       {
         "t": "wikipediade",
         "s": "Wikipedia Deutschland",
-        "u": "http://de.wikipedia.org/w/index.php?search=%s"
+        "u": "https://de.wikipedia.org/w/index.php?search=%s"
       },
       {
         "t": "wikipediait",
@@ -64159,7 +64161,7 @@
       {
         "t": "wikten",
         "s": "Wiktionary",
-        "u": "http://en.wiktionary.org/wiki/Special:Search?search=%s&go=Define"
+        "u": "https://en.wiktionary.org/wiki/Special:Search?search=%s&go=Define"
       },
       {
         "t": "wikteo",
@@ -64189,7 +64191,7 @@
       {
         "t": "wiktionary",
         "s": "Wiktionary",
-        "u": "http://en.wiktionary.org/wiki/Special:Search?search=%s&go=Define"
+        "u": "https://en.wiktionary.org/wiki/Special:Search?search=%s&go=Define"
       },
       {
         "t": "wiktit",
@@ -65179,7 +65181,7 @@
       {
         "t": "wpl",
         "s": "Wikipedia (PL)",
-        "u": "http://pl.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
+        "u": "https://pl.wikipedia.org/wiki/Special:Search?search=%s&go=Go"
       },
       {
         "t": "wpost",
@@ -65374,7 +65376,7 @@
       {
         "t": "wren",
         "s": "WordReference (EN)",
-        "u": "http://www.wordreference.com/definition/%s"
+        "u": "https://www.wordreference.com/definition/%s"
       },
       {
         "t": "wrep",
@@ -65499,7 +65501,7 @@
       {
         "t": "wrn",
         "s": "WordReference (EN)",
-        "u": "http://www.wordreference.com/definition/%s"
+        "u": "https://www.wordreference.com/definition/%s"
       },
       {
         "t": "wro",
@@ -65579,7 +65581,7 @@
       {
         "t": "wr",
         "s": "WordReference Definition",
-        "u": "http://www.wordreference.com/definition/%s"
+        "u": "https://www.wordreference.com/definition/%s"
       },
       {
         "t": "wrze",
@@ -67819,7 +67821,7 @@
       {
         "t": "г",
         "s": "Google Ru",
-        "u": "https://google.com/search?hl=ru&q=%s"
+        "u": "https://www.google.com/search?hl=ru&q=%s"
       },
       {
         "t": "гбг",
@@ -67922,13 +67924,225 @@
         "u": "http://astronet.ge/?s=%s"
       }
     ],
-    "lastSync": "2026-11-09T22:03:40.780Z"
+    "lastSync": "2026-11-28T04:16:55.300Z"
   },
   "emojiLauncher": {
     "enabled": true,
     "pasteOnSelect": false
   },
   "dankRazer": {
+    "enabled": true
+  },
+  "nvidiaGpuMonitor": {
+    "enabled": true
+  },
+  "shazam": {
+    "enabled": true
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "="
+  },
+  "dankGithub": {
+    "enabled": true
+  },
+  "githubNotifier": {
+    "enabled": true
+  },
+  "dankTranslateAI": {
+    "enabled": true
+  },
+  "audioPortSwitcher": {
+    "enabled": true
+  },
+  "batteryPlus": {
+    "enabled": true
+  },
+  "dankChat": {
+    "enabled": true
+  },
+  "aiAssistant": {
+    "enabled": true,
+    "providers": {
+      "openai": {
+        "baseUrl": "https://api.openai.com",
+        "model": "gpt-5.2",
+        "apiKey": "",
+        "saveApiKey": false,
+        "apiKeyEnvVar": "",
+        "temperature": 0.7,
+        "maxTokens": 4096,
+        "timeout": 30
+      },
+      "anthropic": {
+        "baseUrl": "https://api.anthropic.com",
+        "model": "claude-sonnet-4-5",
+        "apiKey": "",
+        "saveApiKey": false,
+        "apiKeyEnvVar": "",
+        "temperature": 0.7,
+        "maxTokens": 4096,
+        "timeout": 30
+      },
+      "gemini": {
+        "baseUrl": "https://generativelanguage.googleapis.com",
+        "model": "gemini-3-flash-preview",
+        "apiKey": "",
+        "saveApiKey": false,
+        "apiKeyEnvVar": "",
+        "temperature": 0.7,
+        "maxTokens": 4096,
+        "timeout": 30,
+        "geminiWebSearch": false
+      },
+      "inception": {
+        "baseUrl": "https://api.inceptionlabs.ai/v1",
+        "model": "mercury-2",
+        "apiKey": "",
+        "saveApiKey": false,
+        "apiKeyEnvVar": "",
+        "temperature": 0.75,
+        "maxTokens": 8192,
+        "timeout": 30,
+        "inceptionReasoningEffort": "medium",
+        "inceptionReasoningSummary": true,
+        "inceptionReasoningSummaryWait": false
+      },
+      "ollama": {
+        "baseUrl": "http://localhost:11434",
+        "model": "",
+        "apiKey": "",
+        "saveApiKey": false,
+        "apiKeyEnvVar": "",
+        "temperature": 0.7,
+        "maxTokens": 4096,
+        "timeout": 30
+      },
+      "custom": {
+        "baseUrl": "https://api.openai.com",
+        "model": "gpt-5.2",
+        "apiKey": "",
+        "saveApiKey": false,
+        "apiKeyEnvVar": "",
+        "temperature": 0.7,
+        "maxTokens": 4096,
+        "timeout": 30
+      }
+    },
+    "modelPresets": {
+      "openai": {
+        "selectedId": "default",
+        "presets": [
+          {
+            "id": "default",
+            "name": "Default",
+            "values": {
+              "model": "gpt-5.2",
+              "temperature": 0.7,
+              "maxTokens": 4096,
+              "timeout": 30
+            }
+          }
+        ]
+      },
+      "anthropic": {
+        "selectedId": "default",
+        "presets": [
+          {
+            "id": "default",
+            "name": "Default",
+            "values": {
+              "model": "claude-sonnet-4-5",
+              "temperature": 0.7,
+              "maxTokens": 4096,
+              "timeout": 30
+            }
+          }
+        ]
+      },
+      "gemini": {
+        "selectedId": "default",
+        "presets": [
+          {
+            "id": "default",
+            "name": "Default",
+            "values": {
+              "model": "gemini-3-flash-preview",
+              "temperature": 0.7,
+              "maxTokens": 4096,
+              "timeout": 30,
+              "geminiWebSearch": false
+            }
+          }
+        ]
+      },
+      "inception": {
+        "selectedId": "default",
+        "presets": [
+          {
+            "id": "default",
+            "name": "Default",
+            "values": {
+              "model": "mercury-2",
+              "temperature": 0.75,
+              "maxTokens": 8192,
+              "timeout": 30,
+              "inceptionReasoningEffort": "medium",
+              "inceptionReasoningSummary": true,
+              "inceptionReasoningSummaryWait": false
+            }
+          }
+        ]
+      },
+      "ollama": {
+        "selectedId": "default",
+        "presets": [
+          {
+            "id": "default",
+            "name": "Default",
+            "values": {
+              "model": "",
+              "temperature": 0.7,
+              "maxTokens": 4096,
+              "timeout": 30
+            }
+          }
+        ]
+      },
+      "custom": {
+        "selectedId": "default",
+        "presets": [
+          {
+            "id": "default",
+            "name": "Default",
+            "values": {
+              "model": "gpt-5.2",
+              "temperature": 0.7,
+              "maxTokens": 4096,
+              "timeout": 30
+            }
+          }
+        ]
+      }
+    },
+    "provider": "openai",
+    "baseUrl": "https://api.openai.com",
+    "model": "gpt-5.2",
+    "apiKey": "",
+    "saveApiKey": false,
+    "apiKeyEnvVar": "",
+    "temperature": 0.7,
+    "maxTokens": 4096,
+    "timeout": 30,
+    "geminiWebSearch": false
+  },
+  "audioSwitcher": {
+    "enabled": true
+  },
+  "ocrScanner": {
+    "enabled": true
+  },
+  "wallhavenCarousel": {
     "enabled": true
   }
 }
