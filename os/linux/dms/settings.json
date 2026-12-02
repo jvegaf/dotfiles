@@ -1,7 +1,8 @@
 {
   "dmsWindowsFloatingSeeded": [
     "niri",
-    "mango"
+    "mango",
+    "hyprland"
   ],
   "configVersion": 42,
   "density": "compact",
@@ -344,5 +345,6 @@
       "id": "settings",
       "enabled": false
     }
-  ]
+  ],
+  "hyprlandLayoutGapsOverride": 10
 }
