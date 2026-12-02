@@ -1,0 +1,17 @@
+1password
+ai-usagebar-bin
+aur-scanner
+camcraft
+easyeda-bin
+freecad-weekly-appimage
+gentle-dot
+gitcomet-bin
+herdr-bin
+libgnome-keyring
+moji-plus
+opencode-bin
+orca-slicer-bin
+solidcraft-bin
+vial-appimage
+whatsapp-tui-git
+zcode-bin
