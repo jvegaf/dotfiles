@@ -28,7 +28,7 @@ document = [
 ]
 
 markdown = [
-  { run = 'md-viewer %s', orphan = true, desc = "md viewer", for = "linux" },
+  { run = 'moji-next %s', block = true, desc = "Moji Next", for = "linux" },
   { run = 'xdg-open %s', orphan = true, desc = "xdg-open", for = "linux" },
 ]
 

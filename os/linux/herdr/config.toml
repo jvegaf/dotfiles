@@ -139,7 +139,7 @@ description = "navigate right (neovim/herdr)"
 
 
 [[keys.command]]
-key = "prefix+alt+p"
+key = "prefix+p"
 type = "plugin_action"
 command = "ray.plugin-manager.open"
 description = "open plugin manager"
@@ -148,11 +148,11 @@ description = "open plugin manager"
 # nvim en la carpeta del pane enfocado o, si es un pane de Claude, en la del
 # proyecto que esta editando (ver el script). "pane" abre un pane temporal que
 # se cierra al salir de nvim.
-[[keys.command]]
-key = "prefix+shift+e"
-type = "pane"
-description = "nvim en el proyecto"
-command = 'node "$XDG_CONFIG_DIR/herdr/scripts/nvim-here.mjs"'
+# [[keys.command]]
+# key = "prefix+shift+e"
+# type = "pane"
+# description = "nvim en el proyecto"
+# command = 'node "$XDG_CONFIG_DIR/herdr/scripts/nvim-here.mjs"'
 
 [[keys.command]] # lazygit: open in a split
 key = "prefix+shift+g"

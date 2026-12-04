@@ -68143,6 +68143,7 @@
     "enabled": true
   },
   "wallhavenCarousel": {
-    "enabled": true
+    "enabled": true,
+    "folder": "~/.backgrounds"
   }
 }

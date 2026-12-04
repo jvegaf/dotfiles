@@ -163,11 +163,11 @@
   {
     "plugin_id": "herdr-gentle-shell",
     "name": "Herdr Gentle Shell",
-    "version": "1.8.0",
+    "version": "2.2.0",
     "min_herdr_version": "0.9.4",
     "description": "Herdr sidebar states for Pi + Gentle Shell agents: oldest running role (explorer, worker, verify, judge) with total count in parentheses only when above one, ask, review, blocked, done, idle, plus exact +N/-N SessionChanges segments.",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-gentle-shell-1ac7b4ec92f6/2643053-0/checkout/herdr-plugin/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-gentle-shell-1ac7b4ec92f6/2643053-0/checkout/herdr-plugin",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-gentle-shell-1ac7b4ec92f6/49273-0/checkout/herdr-plugin/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-gentle-shell-1ac7b4ec92f6/49273-0/checkout/herdr-plugin",
     "enabled": true,
     "platforms": [
       "linux"
@@ -273,19 +273,19 @@
       "owner": "jonasotoaguilar",
       "repo": "herdr-gentle-shell",
       "subdir": "herdr-plugin",
-      "resolved_commit": "839d2c78fcd52bc1a949e524cebd3ce99821a9d6",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr-gentle-shell-1ac7b4ec92f6/2643053-0/checkout",
-      "installed_unix_ms": 1795071409067
+      "resolved_commit": "e5eb37a3654d2af9c3eb30162b41579e985f9bb5",
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr-gentle-shell-1ac7b4ec92f6/49273-0/checkout",
+      "installed_unix_ms": 1796338512096
     }
   },
   {
     "plugin_id": "herdr-lazy",
     "name": "herdr-lazy",
-    "version": "0.44.3",
+    "version": "0.47.0",
     "min_herdr_version": "0.9.0",
     "description": "Be lazy: a curated, batteries-included plugin distro & manager for herdr",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-lazy-7e53bfc3c6d3/26572-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-lazy-7e53bfc3c6d3/26572-0/checkout",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-lazy-7e53bfc3c6d3/49306-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-lazy-7e53bfc3c6d3/49306-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -435,19 +435,19 @@
       "kind": "github",
       "owner": "natori-hrj",
       "repo": "herdr-lazy",
-      "resolved_commit": "b9c45953df72d2bab031861f44b28aefb0c60ecf",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr-lazy-7e53bfc3c6d3/26572-0/checkout",
-      "installed_unix_ms": 1795474787992
+      "resolved_commit": "1ce8d05214f70092f3261111ad9a129a0cf34348",
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr-lazy-7e53bfc3c6d3/49306-0/checkout",
+      "installed_unix_ms": 1796338518426
     }
   },
   {
     "plugin_id": "herdr.auto-title",
     "name": "Auto Title",
-    "version": "0.24.0",
+    "version": "0.26.0",
     "min_herdr_version": "0.8.2",
     "description": "Automatically generates contextual tab titles",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/39781-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/39781-0/checkout",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/49417-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/49417-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -514,9 +514,9 @@
       "kind": "github",
       "owner": "kryptamine",
       "repo": "herdr-auto-title",
-      "resolved_commit": "b046f17b2de3ac7593daaad327e651804fb857ff",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/39781-0/checkout",
-      "installed_unix_ms": 1795476844453
+      "resolved_commit": "7f7e636a271e50714324d47c1d991357ca82caa1",
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/49417-0/checkout",
+      "installed_unix_ms": 1796338524747
     }
   },
   {
@@ -525,8 +525,8 @@
     "version": "0.3.0",
     "min_herdr_version": "0.7.4",
     "description": "Neovim-style which-key popup: press a leader, see the next keys, run herdr actions",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/37223-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/37223-0/checkout",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/80776-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/80776-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -564,8 +564,103 @@
       "owner": "pradyb",
       "repo": "herdr-which-key",
       "resolved_commit": "cd760c7d03a32dc2f8cfa40eaab3cc9beeac116b",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/37223-0/checkout",
-      "installed_unix_ms": 1794882563136
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/80776-0/checkout",
+      "installed_unix_ms": 1796339878337
+    }
+  },
+  {
+    "plugin_id": "ray.plugin-manager",
+    "name": "Plugin Manager",
+    "version": "0.6.0",
+    "min_herdr_version": "0.7.4",
+    "description": "Manage herdr plugins from a popup: list, install, update, enable/disable, uninstall, browse the marketplace, open repo in browser, edit plugins.json",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/ray.plugin-manager-75f462e8e1d0/41064-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/ray.plugin-manager-75f462e8e1d0/41064-0/checkout",
+    "enabled": true,
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "actions": [
+      {
+        "id": "open",
+        "title": "Open plugin manager",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "command": [
+          "bash",
+          "-c",
+          "exec \"${HERDR_BIN_PATH:-herdr}\" plugin pane open --plugin ray.plugin-manager --entrypoint manager --placement popup --focus"
+        ]
+      },
+      {
+        "id": "open-windows",
+        "title": "Open plugin manager (Windows)",
+        "contexts": [
+          "workspace"
+        ],
+        "platforms": [
+          "windows"
+        ],
+        "command": [
+          "powershell.exe",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-Command",
+          "& \"$env:HERDR_PLUGIN_ROOT/bin/windows.ps1\" open"
+        ]
+      }
+    ],
+    "panes": [
+      {
+        "id": "manager",
+        "title": "Plugin Manager",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "placement": "popup",
+        "width": 82,
+        "height": 28,
+        "command": [
+          "bash",
+          "-c",
+          "exec bash \"$HERDR_PLUGIN_ROOT/bin/manager.sh\""
+        ]
+      },
+      {
+        "id": "manager-windows",
+        "title": "Plugin Manager",
+        "platforms": [
+          "windows"
+        ],
+        "placement": "popup",
+        "width": 82,
+        "height": 28,
+        "command": [
+          "powershell.exe",
+          "-NoProfile",
+          "-ExecutionPolicy",
+          "Bypass",
+          "-Command",
+          "& \"$env:HERDR_PLUGIN_ROOT/bin/windows.ps1\" manager"
+        ]
+      }
+    ],
+    "source": {
+      "kind": "github",
+      "owner": "speardragon",
+      "repo": "herdr-plugin-manager",
+      "resolved_commit": "8ed222ab7efe735b3ef5e037e7ee81d6d7650e4e",
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/ray.plugin-manager-75f462e8e1d0/41064-0/checkout",
+      "installed_unix_ms": 1796338259066
     }
   },
   {
@@ -574,8 +669,8 @@
     "version": "0.1.0",
     "min_herdr_version": "0.7.0",
     "description": "Seamless navigation across herdr panes and Neovim splits, for smart-splits.nvim v3",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/74678-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/74678-0/checkout",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/45113-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/45113-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -636,8 +731,8 @@
       "owner": "adriankarlen",
       "repo": "smart-splits-backend-herdr",
       "resolved_commit": "da1e50ae7bec7a7c2781aaf5a531eff350bdab20",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/74678-0/checkout",
-      "installed_unix_ms": 1794883607011
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/45113-0/checkout",
+      "installed_unix_ms": 1796338354785
     }
   }
 ]

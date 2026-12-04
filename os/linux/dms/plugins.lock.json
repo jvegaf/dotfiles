@@ -5,25 +5,17 @@
       "repo": "https://github.com/bernardopg/AiOverviewControl",
       "commit": "cce8fff14085cad8ba72487f650a621a02e8005b"
     },
-    "aiQuotas": {
-      "repo": "https://github.com/agneswd/dms-ai-quotas",
-      "commit": "b3a4b144ef8ddcbe0aedcfb516f1c986bb64e9f5"
-    },
     "audioSwitcher": {
       "repo": "https://github.com/CD-Z/dms-plugins",
       "commit": "368ad257fe20dfcb852fe77e1a82328ab215e49d"
     },
     "calculator": {
       "repo": "https://github.com/rochacbruno/DankCalculator",
-      "commit": "a27b80ad8c3dd42da11af83461674fb362817515"
+      "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
     },
     "dankChat": {
       "repo": "https://github.com/coldi1337/DankChat",
       "commit": "2f28e2bf54ba3f02e10440af8ffc22875e273ed8"
-    },
-    "dankTranslateAI": {
-      "repo": "https://github.com/SakuraToErii/dank-translate-ai",
-      "commit": "dc28a8047e56327adefb17cb6beccb49442ea803"
     },
     "dockerManager": {
       "repo": "https://github.com/LuckShiba/DmsDockerManager",
@@ -55,10 +47,6 @@
     "wallhavenCarousel": {
       "repo": "https://github.com/alicercedigital/wallhaven-carousel",
       "commit": "a2f61b2d0bfa6fb569cabb40d479c957111a5be7"
-    },
-    "wallpaperCarousel": {
-      "repo": "https://github.com/motor-dev/wallpaperCarousel",
-      "commit": "0ed803b40736359d3b32aa9cd3aaf342b3695759"
     },
     "webSearch": {
       "repo": "https://github.com/devnullvoid/dms-web-search",
