@@ -26,14 +26,6 @@
           "enabled": true,
           "focusedWindowCompactMode": false,
           "focusedWindowSize": 1
-        },
-        {
-          "id": "aiOverviewControl",
-          "enabled": true
-        },
-        {
-          "id": "aiQuotas",
-          "enabled": true
         }
       ],
       "centerWidgets": [
@@ -170,7 +162,7 @@
         },
         {
           "id": "notifications",
-          "enabled": true
+          "enabled": false
         },
         {
           "id": "privacy",
@@ -346,5 +338,6 @@
       "enabled": false
     }
   ],
-  "hyprlandLayoutGapsOverride": 10
+  "hyprlandLayoutGapsOverride": 10,
+  "displayNameMode": "model"
 }

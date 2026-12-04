@@ -32,7 +32,7 @@ export XDG_DATA_DIRS="/var/lib/flatpak/exports/share:$HOME/.local/share/flatpak/
 # Related defaults: GENTLE_PI_AGENTS_KEY (collapse card, ctrl+shift+a),
 # GENTLE_PI_AGENTS_STOP_KEY (stop a subagent, alt+s).
 # export GENTLE_PI_AGENTS_VIEW_KEY="ctrl+shift+j"
-
+export GENTLE_PI_REVIEW_RELAY_IDLE_TIMEOUT_MS=300000
 # REA (Reverse Engineer Anything) — analysis engines
 export GHIDRA_INSTALL_DIR=/opt/ghidra
 export HOPPER_LAUNCHER_PATH=/opt/hopper-v4/bin/Hopper

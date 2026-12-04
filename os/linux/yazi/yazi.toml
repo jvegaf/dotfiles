@@ -28,7 +28,7 @@ document = [
 ]
 
 markdown = [
-  { run = 'moji-next %s', block = true, desc = "Moji Next", for = "linux" },
+  { run = 'moji-next %s', orphan = true, desc = "Moji Next", for = "linux" },
   { run = 'xdg-open %s', orphan = true, desc = "xdg-open", for = "linux" },
 ]
 
@@ -63,6 +63,7 @@ fallback = [
 rules = [
   { url = "*/", use = "folder" },
 
+  { url = "*.md", use = "markdown" },
   { mime = "text/*", use = "text" },
   { mime = "image/*", use = "image" },
   { mime = "video/*", use = "video" },
