@@ -10,7 +10,7 @@ echo "======================================================"
 
 echo -e "\n[1/5] Instalando dependencias necesarias (curl)..."
 # Actualiza e instala curl sin pedir confirmación
-sudo pacman -Sy --noconfirm curl
+sudo pacman -Sy --needed --noconfirm curl
 
 echo -e "\n[2/5] Descargando y ejecutando el instalador oficial de Nix..."
 # Ejecuta el script de Nix en modo multi-usuario y acepta todo automáticamente (--yes)
