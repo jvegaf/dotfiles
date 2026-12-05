@@ -3,7 +3,7 @@
   "plugins": {
     "aiOverviewControl": {
       "repo": "https://github.com/bernardopg/AiOverviewControl",
-      "commit": "cce8fff14085cad8ba72487f650a621a02e8005b"
+      "commit": "c453b39b72d37bfe1838e0412194f65178c5aae9"
     },
     "audioSwitcher": {
       "repo": "https://github.com/CD-Z/dms-plugins",
@@ -19,7 +19,7 @@
     },
     "dockerManager": {
       "repo": "https://github.com/LuckShiba/DmsDockerManager",
-      "commit": "f6f7d94c84510da098980a2bb733137e90f98fd8"
+      "commit": "65a705b57639822720893123b5af88142291dde4"
     },
     "emojiLauncher": {
       "repo": "https://github.com/devnullvoid/dms-emoji-launcher",
@@ -32,12 +32,12 @@
     "ocrScanner": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "ocrScanner",
-      "commit": "3575e11e9ba494548b901c11b999a1f3f5718996"
+      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
     },
     "quickCapture": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "quickCapture",
-      "commit": "3575e11e9ba494548b901c11b999a1f3f5718996"
+      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
     },
     "systemMonitorPlus": {
       "repo": "https://github.com/Dadangdut33/dms-plugins",

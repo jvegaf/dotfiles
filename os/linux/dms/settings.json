@@ -339,5 +339,20 @@
     }
   ],
   "hyprlandLayoutGapsOverride": 10,
-  "displayNameMode": "model"
+  "displayNameMode": "model",
+  "syncModeWithPortal": false,
+  "matugenTemplateHyprland": false,
+  "matugenTemplateGtk": false,
+  "matugenTemplateQt5ct": false,
+  "matugenTemplateQt6ct": false,
+  "matugenTemplateQtengine": false,
+  "matugenTemplateFirefox": false,
+  "matugenTemplateGhostty": false,
+  "matugenTemplateKitty": false,
+  "matugenTemplateKcolorscheme": false,
+  "matugenTemplateZed": false,
+  "matugenTemplateEmacs": false,
+  "matugenTemplateVscode": false,
+  "runUserMatugenTemplates": false,
+  "runDmsMatugenTemplates": false
 }
