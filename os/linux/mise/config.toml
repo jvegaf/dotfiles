@@ -2,4 +2,4 @@
 bun = "latest"
 go = "latest"
 node = "26"
-pnpm = "latest"
+pnpm = "11"

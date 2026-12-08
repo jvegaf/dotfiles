@@ -360,5 +360,6 @@
   "runUserMatugenTemplates": false,
   "runDmsMatugenTemplates": false,
   "hyprlandLayoutGapsOutOverride": 13,
-  "customThemeFile": "/home/th3g3ntl3man/.config/dms/themes/arcdarkest/theme.json"
+  "customThemeFile": "/home/th3g3ntl3man/.config/dms/themes/arcdarkest/theme.json",
+  "textRenderType": 0
 }
