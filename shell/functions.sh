@@ -279,3 +279,10 @@ checkVirus() {
 gentleShellInstall() {
   PI_CODING_AGENT_DIR="${HOME}/.local/share/gentle-shell/install/agent" pi install "$@"
 }
+
+getYTsubs() {
+  yt-dlp --skip-download --write-auto-subs --sub-langs "es" -o subs "$1"
+  sed -e '/^WEBVTT/d' -e '/^Kind:/d' -e '/^Language:/d' -e '/-->/d' \
+      -e 's/<[^>]*>//g' -e '/^[[:space:]]*$/d' subs.es.vtt | uniq > transcripcion.txt
+  rm subs.es.vtt
+}

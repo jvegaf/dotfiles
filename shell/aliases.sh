@@ -68,6 +68,11 @@ alias gsupg='gentle-shell upgrade --channel main'
 alias grc="gh repo clone"
 alias grs="gh repo view --web"
 
+alias fps="flatpak search"
+alias fpi="flatpak install"
+alias fpr="flatpak run"
+alias fpl="flatpak list"
+
 # Arch
 alias paru="paru --bottomup"
 alias yau="yay -Syyu"

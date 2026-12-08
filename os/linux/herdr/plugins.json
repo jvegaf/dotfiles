@@ -446,8 +446,8 @@
     "version": "0.26.0",
     "min_herdr_version": "0.8.2",
     "description": "Automatically generates contextual tab titles",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/49417-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/49417-0/checkout",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/26229-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/26229-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -514,9 +514,9 @@
       "kind": "github",
       "owner": "kryptamine",
       "repo": "herdr-auto-title",
-      "resolved_commit": "7f7e636a271e50714324d47c1d991357ca82caa1",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/49417-0/checkout",
-      "installed_unix_ms": 1796338524747
+      "resolved_commit": "4126252063ba2c559907dc55f1f1a53f19092331",
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr.auto-title-4b7d61f48ce8/26229-0/checkout",
+      "installed_unix_ms": 1796677212126
     }
   },
   {
