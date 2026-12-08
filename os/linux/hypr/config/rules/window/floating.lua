@@ -8,8 +8,8 @@ hl.window_rule({
 	match = { title = "^([Pp]icture[-\\s]?[Ii]n[-\\s]?[Pp]icture)(.*)$" },
 	float = true,
 	keep_aspect_ratio = true,
-	size = { "max(monitor_w, monitor_h)*0.25", "min(monitor_w, monitor_h)*0.25" },
-	move = { "1426", "39" },
+	size = { "max(monitor_w, monitor_h)*0.15", "min(monitor_w, monitor_h)*0.15" },
+	move = { "monitor_w-(monitor_w*0.15)", "50" },
 	pin = true,
 })
 
@@ -17,7 +17,7 @@ hl.window_rule({ match = { class = "org\\.gnome\\.Decibels" }, float = true, cen
 hl.window_rule({ match = { class = "vlc" }, float = true, center = true })
 
 -- Apps
-hl.window_rule({ match = { class = "^(.*[Ll]auncher.*)$" }, float = true, monitor = PRIMARY_MONITOR })
+hl.window_rule({ match = { class = "^(.*[Ll]auncher.*)$" }, float = true })
 hl.window_rule({
 	match = { class = "^(.*[Cc]alc.*)$" },
 	float = true,
@@ -66,6 +66,7 @@ local floatApps = {
 	{ class = "^(org.pulseaudio.pavucontrol|blueman-manager|nm-applet|nm-connection-editor)$" },
 	{ title = "^(Winetricks.*|Protontricks.*)$" },
 	{ title = "^(Addon Manager version*)$" },
+	{ class = "^(org.keepassxc.KeePassXC)$" },
 }
 for _, m in ipairs(floatApps) do
 	hl.window_rule({ match = m, float = true })

@@ -1,0 +1,16 @@
+1password
+aur-scanner
+dux-calendar-bin
+dux-search-bin
+freecad-weekly-appimage
+gitcomet-bin
+google-chrome
+herdr-bin
+karere-bin
+libsoup
+moji-next
+orca-slicer-bin
+solidcraft-bin
+vectorcraft-bin
+vial-appimage
+zmk-studio-bin

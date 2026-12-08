@@ -13,10 +13,6 @@
       "repo": "https://github.com/rochacbruno/DankCalculator",
       "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
     },
-    "dankChat": {
-      "repo": "https://github.com/coldi1337/DankChat",
-      "commit": "2f28e2bf54ba3f02e10440af8ffc22875e273ed8"
-    },
     "dockerManager": {
       "repo": "https://github.com/LuckShiba/DmsDockerManager",
       "commit": "65a705b57639822720893123b5af88142291dde4"
@@ -32,12 +28,12 @@
     "ocrScanner": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "ocrScanner",
-      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
+      "commit": "af2113193ce0a0b706426b529bda4bdc0097fcb3"
     },
     "quickCapture": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "quickCapture",
-      "commit": "57e2d433a752066e8c859a87601248267a49a6f7"
+      "commit": "af2113193ce0a0b706426b529bda4bdc0097fcb3"
     },
     "systemMonitorPlus": {
       "repo": "https://github.com/Dadangdut33/dms-plugins",

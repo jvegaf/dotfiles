@@ -6,8 +6,8 @@
   ],
   "configVersion": 42,
   "density": "compact",
-  "currentThemeName": "dynamic",
-  "currentThemeCategory": "dynamic",
+  "currentThemeName": "custom",
+  "currentThemeCategory": "registry",
   "barConfigs": [
     {
       "id": "default",
@@ -26,6 +26,10 @@
           "enabled": true,
           "focusedWindowCompactMode": false,
           "focusedWindowSize": 1
+        },
+        {
+          "id": "dankChat",
+          "enabled": true
         }
       ],
       "centerWidgets": [
@@ -302,8 +306,8 @@
   "foregroundLayerTransparency": 1,
   "popupTransparency": 1,
   "matugenScheme": "scheme-tonal-spot",
-  "matugenSourceMode": "dominant",
-  "matugenContrast": 0,
+  "matugenSourceMode": "colorful",
+  "matugenContrast": 0.46,
   "matugenSpec": "dms",
   "connectedFrameBarStyleBackups": {},
   "frameEnabled": false,
@@ -338,7 +342,7 @@
       "enabled": false
     }
   ],
-  "hyprlandLayoutGapsOverride": 10,
+  "hyprlandLayoutGapsOverride": 5,
   "displayNameMode": "model",
   "syncModeWithPortal": false,
   "matugenTemplateHyprland": false,
@@ -354,5 +358,7 @@
   "matugenTemplateEmacs": false,
   "matugenTemplateVscode": false,
   "runUserMatugenTemplates": false,
-  "runDmsMatugenTemplates": false
+  "runDmsMatugenTemplates": false,
+  "hyprlandLayoutGapsOutOverride": 13,
+  "customThemeFile": "/home/th3g3ntl3man/.config/dms/themes/arcdarkest/theme.json"
 }
