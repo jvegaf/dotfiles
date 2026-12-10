@@ -8,7 +8,7 @@ log::note "Installing Gentle AI"
 
 curl -fsSL https://raw.githubusercontent.com/Gentleman-Programming/gentle-ai/main/scripts/install.sh | bash
 
-gentle-ai install --agent opencode --channel nightly
+# gentle-ai install --agent opencode --channel nightly
 # pi install npm:pi-interview
 
 # pi install npm:gentle-pi

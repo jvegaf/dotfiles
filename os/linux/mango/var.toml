@@ -1,3 +1,4 @@
 [var]
 term = "kitty"
 dms_call = "dms ipc call"
+file_browser = "nautilus"

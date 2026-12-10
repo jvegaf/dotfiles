@@ -1,0 +1,39 @@
+{
+	"bed_exclude_area": [
+		"70x210",
+		"150x210",
+		"150x220",
+		"70x220"
+	],
+	"change_filament_gcode": "M600",
+	"from": "Bundle",
+	"inherits": "Creality K1C 0.8 nozzle",
+	"layer_change_gcode": "SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}\n;AFTER_LAYER_CHANGE\n;[layer_z]\n",
+	"machine_end_gcode": "END_PRINT\n",
+	"machine_max_junction_deviation": [
+		"0.01",
+		"0.01"
+	],
+	"machine_start_gcode": "SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]\nM140 S0\nM104 S0\nM106 S0\nM106 P2 S0 \nSTART_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]",
+	"manual_filament_change": "1",
+	"name": "Creality K1C 0.8 nozzle - Timelapse - M600",
+	"nozzle_type": [
+		"hardened_steel"
+	],
+	"printer_agent": "moonraker",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_notes": "# Creality K1C 0.8mm Nozzle \n\nThis Creality K1C printer profile is customized to support the features added by the Helper-Script and custom G-code. \n\n## Supported Features\n\n- Enhanced layer-macro timelapse recording\n- KAMP (Klipper Adaptive Mesh & Purging)\n- M600 filament change macro (single extruder multi-material)\n- M141 chamber temperature macro\n- PROWIPER nozzle wiping mod\n- Custom `HEAT_SOAK` macro for preheating the chamber",
+	"printer_settings_id": "Creality K1C 0.8 nozzle - Timelapse - M600",
+	"support_chamber_temp_control": "1",
+	"thumbnails": "100x100/PNG, 300x300/PNG, 600x600/PNG",
+	"time_lapse_gcode": "TIMELAPSE_TAKE_FRAME",
+	"version": "2.3.0.3",
+	"z_hop_types": [
+		"Spiral Lift"
+	]
+}

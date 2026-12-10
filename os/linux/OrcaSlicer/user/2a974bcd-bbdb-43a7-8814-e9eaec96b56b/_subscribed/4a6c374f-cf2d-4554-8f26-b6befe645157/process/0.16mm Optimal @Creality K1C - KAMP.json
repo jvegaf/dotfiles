@@ -1,0 +1,14 @@
+{
+	"from": "Bundle",
+	"inherits": "0.16mm Optimal @Creality K1C",
+	"name": "0.16mm Optimal @Creality K1C - KAMP",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "0.16mm Optimal @Creality K1C - KAMP",
+	"support_type": "tree(auto)",
+	"version": "2.3.0.3"
+}

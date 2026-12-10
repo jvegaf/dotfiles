@@ -1,0 +1,16 @@
+{
+    "author": "638cfd67-16d5-410a-a195-214c48af94b2",
+    "description": "ESUNPLA+",
+    "filament_presets": [
+        "eSUN PLA+ 0.20mm"
+    ],
+    "id": "1fed1f7e-c905-47ff-905f-5f60d1fab3d6",
+    "imported_time": 1796845572,
+    "name": "Esun PLA+ Creality K1C",
+    "print_presets": [],
+    "printer_presets": [
+        "Creality K1C 0.4 nozzle - MASTER"
+    ],
+    "updated_time": 0,
+    "version": "1.00"
+}
