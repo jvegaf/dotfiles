@@ -1,0 +1,7 @@
+#!/bin/bash
+
+# set -eu pipefail
+
+curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o /tmp/strata/install.sh && sh /tmp/strata/install.sh
+
+exit 0

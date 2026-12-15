@@ -46,14 +46,14 @@ prefix = "ctrl+a"
 # open_notification_target = "prefix+o"
 # workspace_picker = "prefix+w"
 # goto = "prefix+g"
-# new_workspace = "prefix+shift+n"
+new_workspace = "prefix+g"
+previous_workspace = "prefix+k" # optional, unset by default
+next_workspace = "prefix+j"     # optional, unset by default
 # new_worktree = "prefix+shift+g"
 # open_worktree = ""    # optional, unset by default
 # remove_worktree = ""  # optional, unset by default; opens confirmation
 # rename_workspace = "prefix+shift+w"
 # close_workspace = "prefix+shift+d"
-# previous_workspace = "" # optional, unset by default
-# next_workspace = ""     # optional, unset by default
 # previous_agent = ""     # optional, unset by default
 # next_agent = ""         # optional, unset by default
 focus_agent = "prefix+1..9" # optional indexed binding, e.g. "prefix+alt+1..9"
@@ -141,7 +141,7 @@ description = "navigate right (neovim/herdr)"
 [[keys.command]]
 key = "prefix+p"
 type = "plugin_action"
-command = "ray.plugin-manager.open"
+command = "herdr-lazy.open-pane"
 description = "open plugin manager"
 
 

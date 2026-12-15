@@ -18,3 +18,7 @@ export GSK_RENDERER=ngl
 
 # Java
 export _JAVA_AWT_WM_NONREPARENTING=1
+
+# fonePica
+export GENTLE_DOT_TTS_URL=http://127.0.0.1:8880/v1/audio/speech
+export GENTLE_DOT_TTS_VOICE=F1

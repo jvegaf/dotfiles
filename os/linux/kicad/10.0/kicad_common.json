@@ -1148,6 +1148,9 @@
   "package_manager": {
     "sash_pos": 438
   },
+  "relative_path_defaults": {
+    "jobset_destination": false
+  },
   "session": {
     "pinned_design_block_libs": [],
     "pinned_fp_libs": [],
@@ -1173,6 +1176,6 @@
     "pdf_viewer_name": "",
     "text_editor": "",
     "use_system_pdf_viewer": true,
-    "working_dir": "/home/th3g3ntl3man/Documents/775-noise-filter"
+    "working_dir": "/home/th3g3ntl3man/Code/R3M1XXX/KiCAD/0x01/Deck-Btns"
   }
 }

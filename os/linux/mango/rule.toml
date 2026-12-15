@@ -68,6 +68,12 @@ offset_y = -100
 title = "^([Pp]icture[-\\s]?[Ii]n[-\\s]?[Pp]icture)(.*)$"
 
 [[rule.window_rule]]
+is_floating = 1
+offset_x = 100
+offset_y = -100
+title = "^(Gentle Dot Panel)$"
+
+[[rule.window_rule]]
 tags = 2
 app_id = "mpv"
 
@@ -107,6 +113,18 @@ app_id = "^camcraft$"
 [[rule.window_rule]]
 unfocused_opacity = 1.0
 focused_opacity = 1.0
+tags = 3
+app_id = "^crate-app$"
+
+[[rule.window_rule]]
+unfocused_opacity = 1.0
+focused_opacity = 1.0
+tags = 3
+app_id = "^harmony$"
+
+[[rule.window_rule]]
+unfocused_opacity = 1.0
+focused_opacity = 1.0
 tags = 4
 app_id = "^flatcam$"
 
@@ -141,7 +159,13 @@ layer_name = "launcher"
 no_animation = 1
 no_blur = 1
 no_shadow = 1
-layer_name = "dms"
+layer_name = "^dms:.*"
+
+[[rule.layer_rule]]
+no_animation = 1
+no_blur = 1
+no_shadow = 1
+layer_name = "^(quickshell)$"
 
 [[rule.layer_rule]]
 no_animation = 1
