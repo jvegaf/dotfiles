@@ -1,10 +1,6 @@
 {
   "lockfileVersion": 1,
   "plugins": {
-    "aiOverviewControl": {
-      "repo": "https://github.com/bernardopg/AiOverviewControl",
-      "commit": "c453b39b72d37bfe1838e0412194f65178c5aae9"
-    },
     "audioSwitcher": {
       "repo": "https://github.com/CD-Z/dms-plugins",
       "commit": "368ad257fe20dfcb852fe77e1a82328ab215e49d"
@@ -25,15 +21,23 @@
       "repo": "https://github.com/psyreactor/dms-githubNotifier",
       "commit": "24ce96bc73d08ae60261a0fbe6370d10ac62221a"
     },
+    "nvidiaGpuMonitor": {
+      "repo": "https://github.com/TEJASJONDHALE/dms-nvidia-gpu-monitor",
+      "commit": "fa2bb87a25ddac85d3a77eead11ac80fccc24154"
+    },
     "ocrScanner": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "ocrScanner",
-      "commit": "af2113193ce0a0b706426b529bda4bdc0097fcb3"
+      "commit": "aa909d79ad0dfe70c39a02d836aa96b32e483abc"
+    },
+    "peripheralBattery": {
+      "repo": "https://github.com/carrotciallo/dms-peripheral-battery",
+      "commit": "414126cab40065eb8e73be045d18c9ba4e8ca7cc"
     },
     "quickCapture": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "quickCapture",
-      "commit": "af2113193ce0a0b706426b529bda4bdc0097fcb3"
+      "commit": "aa909d79ad0dfe70c39a02d836aa96b32e483abc"
     },
     "systemMonitorPlus": {
       "repo": "https://github.com/Dadangdut33/dms-plugins",
@@ -46,7 +50,7 @@
     },
     "webSearch": {
       "repo": "https://github.com/devnullvoid/dms-web-search",
-      "commit": "821f5b437ea96739ce1cbc85ce324fb55e8884bb"
+      "commit": "b4af103bb915c90eeb28a50de27389e461355a23"
     }
   }
 }

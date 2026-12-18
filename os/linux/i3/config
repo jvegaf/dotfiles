@@ -212,6 +212,7 @@ assign [class="Code"]            $ws3
 assign [class="Code-Insiders"]   $ws3
 assign [class="Harmony"]         $ws3
 assign [class="Symphony"]        $ws3
+assign [class="flatcam.py"]      $ws4
 # assign [class="1Password""]      $ws4
 assign [class="OrcaSlicer"]      $ws4
 assign [class="TelegramDesktop"] $ws5
@@ -230,6 +231,7 @@ for_window [class="(?i)Symphony"]         focus
 for_window [class="(?i)Harmony"]          focus
 for_window [class="(?i)Thonny"]           focus
 for_window [class="(?i)Code"]             focus
+for_window [class="(?i)flatcam.py"]       focus
 
 
 ########################################################################

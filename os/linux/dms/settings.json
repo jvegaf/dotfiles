@@ -28,7 +28,11 @@
           "focusedWindowSize": 1
         },
         {
-          "id": "dankChat",
+          "id": "nvidiaGpuMonitor",
+          "enabled": true
+        },
+        {
+          "id": "peripheralBattery",
           "enabled": true
         }
       ],

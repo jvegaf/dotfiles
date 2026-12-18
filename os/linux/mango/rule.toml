@@ -128,6 +128,15 @@ focused_opacity = 1.0
 tags = 4
 app_id = "^flatcam$"
 
+[[rule.window_rule]]
+unfocused_opacity = 1.0
+focused_opacity = 1.0
+force_fake_maximize = 1
+no_blur = 1
+no_animation = 1
+tags = 4
+title = "^([Ff]lat[Cc][Aa][Mm])(.*)$"
+
 # layer rule
 [[rule.layer_rule]]
 no_blur = 1

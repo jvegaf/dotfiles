@@ -68145,5 +68145,8 @@
   "wallhavenCarousel": {
     "enabled": true,
     "folder": "~/.backgrounds"
+  },
+  "peripheralBattery": {
+    "enabled": true
   }
 }
