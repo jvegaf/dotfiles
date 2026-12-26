@@ -96,3 +96,8 @@ prepend_previewers = [
   { url = "*.{3mf,obj,pts,ply,stl,step,stp}", run = "f3d-preview" },
   { mime = "application/{*zip,tar,bzip2,7z*,rar,xz,zstd,java-archive}", run = "ouch --archive-icon=' ' --show-file-icons" },
 ]
+
+[preview]
+# Change them to your desired values
+max_width = 1000
+max_height = 1000

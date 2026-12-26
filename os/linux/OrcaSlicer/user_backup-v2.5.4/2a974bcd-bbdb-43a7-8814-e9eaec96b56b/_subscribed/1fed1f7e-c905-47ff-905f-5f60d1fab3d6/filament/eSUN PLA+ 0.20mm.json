@@ -1,0 +1,51 @@
+{
+	"default_filament_colour": [
+		"#00FF00"
+	],
+	"enable_pressure_advance": [
+		"1"
+	],
+	"filament_cost": [
+		"12500"
+	],
+	"filament_density": [
+		"1.23"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_max_volumetric_speed": [
+		"19"
+	],
+	"filament_retract_when_changing_layer": [
+		"0"
+	],
+	"filament_retraction_length": [
+		"0.8"
+	],
+	"filament_settings_id": [
+		"eSUN PLA+ 0.20mm"
+	],
+	"filament_wipe": [
+		"0"
+	],
+	"from": "Bundle",
+	"inherits": "eSUN PLA+ @System",
+	"name": "eSUN PLA+ 0.20mm",
+	"nozzle_temperature": [
+		"225"
+	],
+	"nozzle_temperature_initial_layer": [
+		"230"
+	],
+	"overhang_fan_threshold": [
+		"0%"
+	],
+	"pressure_advance": [
+		"0.036"
+	],
+	"slow_down_layer_time": [
+		"0"
+	],
+	"version": "2.3.0.3"
+}

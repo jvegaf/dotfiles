@@ -1,0 +1,14 @@
+{
+	"from": "Bundle",
+	"gcode_label_objects": "1",
+	"inherits": "0.40mm Standard @Creality K1C",
+	"name": "0.40mm Standard @Creality K1C - KAMP",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "0.40mm Standard @Creality K1C - KAMP",
+	"version": "2.3.0.3"
+}

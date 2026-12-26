@@ -375,6 +375,7 @@
         "spacing": 6,
         "itemSpacing": 6,
         "margin": 8,
+        "notch": false,
         "bottomGap": 0,
         "transparency": 1,
         "followInterfaceStyle": true,
@@ -529,7 +530,9 @@
     "themeModeEndMinute": 0,
     "themeModeShareGammaSettings": true,
     "barPinnedApps": [],
-    "hiddenTrayIds": [],
+    "hiddenTrayIds": [
+      "io.github.tobagin.karere"
+    ],
     "trayItemOrder": [],
     "islandFreePositions": {},
     "dockPins": {},

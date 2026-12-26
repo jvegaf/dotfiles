@@ -1,0 +1,14 @@
+{
+	"from": "Bundle",
+	"inherits": "Creality K1C 0.4 nozzle",
+	"name": "Creality K1C 0.4 nozzle - MASTER",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Creality K1C 0.4 nozzle - MASTER",
+	"time_cost": "35",
+	"version": "2.3.2.51"
+}

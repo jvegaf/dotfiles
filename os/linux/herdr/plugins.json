@@ -285,8 +285,8 @@
     "version": "0.5.4",
     "min_herdr_version": "0.7.0",
     "description": "Seamless navigation and resizing between Herdr panes and Neovim splits",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-splits-d880c4924f2b/39077-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-splits-d880c4924f2b/39077-0/checkout",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-splits-d880c4924f2b/33798-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/herdr-splits-d880c4924f2b/33798-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -395,8 +395,8 @@
       "owner": "lmilojevicc",
       "repo": "herdr-splits.nvim",
       "resolved_commit": "4556fc0e7d4895fd8c86a1727dd9104c39e6e7d4",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr-splits-d880c4924f2b/39077-0/checkout",
-      "installed_unix_ms": 1796971986447
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/herdr-splits-d880c4924f2b/33798-0/checkout",
+      "installed_unix_ms": 1798051472912
     }
   },
   {
@@ -405,8 +405,8 @@
     "version": "0.3.0",
     "min_herdr_version": "0.7.4",
     "description": "Neovim-style which-key popup: press a leader, see the next keys, run herdr actions",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/39039-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/39039-0/checkout",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/34016-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/34016-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -444,8 +444,8 @@
       "owner": "pradyb",
       "repo": "herdr-which-key",
       "resolved_commit": "cd760c7d03a32dc2f8cfa40eaab3cc9beeac116b",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/39039-0/checkout",
-      "installed_unix_ms": 1796971982894
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/pradyb.which-key-1d18e0f47280/34016-0/checkout",
+      "installed_unix_ms": 1798051480096
     }
   },
   {
@@ -454,8 +454,8 @@
     "version": "0.1.0",
     "min_herdr_version": "0.7.0",
     "description": "Seamless navigation across herdr panes and Neovim splits, for smart-splits.nvim v3",
-    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/38990-0/checkout/herdr-plugin.toml",
-    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/38990-0/checkout",
+    "manifest_path": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/34094-0/checkout/herdr-plugin.toml",
+    "plugin_root": "/home/th3g3ntl3man/.dotfiles/os/linux/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/34094-0/checkout",
     "enabled": true,
     "platforms": [
       "linux",
@@ -516,8 +516,8 @@
       "owner": "adriankarlen",
       "repo": "smart-splits-backend-herdr",
       "resolved_commit": "da1e50ae7bec7a7c2781aaf5a531eff350bdab20",
-      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/38990-0/checkout",
-      "installed_unix_ms": 1796971977487
+      "managed_path": "/home/th3g3ntl3man/.config/herdr/plugins/github-installations/smart-splits-backend-herdr-b2e304125d2c/34094-0/checkout",
+      "installed_unix_ms": 1798051483080
     }
   }
 ]

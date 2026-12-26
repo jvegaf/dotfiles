@@ -408,6 +408,7 @@
       "spacing": 6,
       "itemSpacing": 6,
       "margin": 8,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 1,
       "followInterfaceStyle": true,
@@ -465,5 +466,9 @@
       ]
     }
   ],
-  "motionDuration": 0
+  "motionDuration": 0,
+  "batteryChargeLimit": 80,
+  "batteryNotifyChargeLimit": true,
+  "batteryChargeLimitNotificationType": 0,
+  "batteryProfileName": ""
 }

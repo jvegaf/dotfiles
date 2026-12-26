@@ -43,5 +43,30 @@ use = "yazi-rs/plugins:zoom"
 rev = "bebf713"
 hash = "558bbb58e3dd36d488280a8f10e7b904"
 
+[[plugin.deps]]
+use = "yazi-rs/plugins:chmod"
+rev = "67cefda"
+hash = "87472b05a8c420100f6a2b9cde1e7746"
+
+[[plugin.deps]]
+use = "shafayetejaman/sduf"
+rev = "f43ba4a"
+hash = "5f9b8fcd37fc225437a213c9674a0ffa"
+
+[[plugin.deps]]
+use = "KKV9/command"
+rev = "523e6a5"
+hash = "a7e5577f7bae80fa064e416c09ac62a4"
+
+[[plugin.deps]]
+use = "ktunprasert/git-files"
+rev = "529444e"
+hash = "a028c3c06630a33b068f4d5bd714a795"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "67cefda"
+hash = "5b2fbef7d1513ce38ff72623a071a5e"
+
 [flavor]
 deps = []

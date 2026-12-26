@@ -40,6 +40,8 @@ require("session"):setup({
 	sync_yanked = true,
 })
 
+require("sduf"):setup()
+
 require("searchjump"):setup({
 	unmatch_fg = catppuccin_palette.overlay0,
 	match_str_fg = catppuccin_palette.green,
